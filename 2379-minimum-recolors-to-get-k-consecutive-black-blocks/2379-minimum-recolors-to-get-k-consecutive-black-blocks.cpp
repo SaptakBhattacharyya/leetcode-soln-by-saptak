@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int minimumRecolors(string blocks, int k) {
+        int w=0;
+        int n=blocks.size();
+        for(int i=0;i<k;i++){
+            if (blocks[i]=='W') w++;
+        }
+        int res=w;
+        for(int i=1;i<=n-k;i++){
+            if (blocks[i-1]=='W') w--;
+            if(blocks[i+k-1]=='W') w++;
+            res=min(res,w);
+        }
+        return res;
+    }
+};
