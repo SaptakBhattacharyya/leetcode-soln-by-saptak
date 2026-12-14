@@ -1,4 +1,4 @@
-class Solution {
+               class Solution {
 public:
     int maxArea(vector<int>& height) {
         int i = 0;
@@ -21,3 +21,4 @@ public:
         return max_area;
     }
 };
+  
